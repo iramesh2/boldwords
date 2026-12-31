@@ -23,7 +23,7 @@ def debug_print(message):
 # Get the OpenAI API key from environment variable and set it
 api_key = os.environ.get("API")
 if api_key:
-    debug_print(f"API key found: {api_key[:4]}...{api_key[-4:]}")
+    debug_print("API key found")
     openai.api_key = api_key
 else:
     st.error("OpenAI API key not found. Please set the API environment variable.")
